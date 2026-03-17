@@ -1,34 +1,44 @@
-# ToDoListApp 📝
+# ToDoListApp ✅
 
-Basit ve modern bir iOS yapılacaklar listesi uygulaması.  
-SwiftUI ile geliştirilmiş, görev ekleme, düzenleme ve silme özellikleri sunar.
+> **A simple daily to-do list app built with SwiftUI**
 
-## 🚀 Özellikler
-- ✅ Yeni görev ekleme
-- ✏️ Mevcut görevleri düzenleme
-- 🗑️ Görevleri silme
-- 📅 Görevlere tarih ekleme
-- 🎨 Modern SwiftUI arayüzü
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-000000?style=flat&logo=apple&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Archived-gray?style=flat)
 
-## 📷 Ekran Görüntüsü
-Aşağıdaki görsel uygulamanın örnek arayüzünü göstermektedir:
+---
 
-![App Screenshot](./screenshot.png)
+## Overview
 
+A lightweight iOS to-do list application built as an early iOS development exercise using Swift and SwiftUI.
 
-## 📦 Kurulum
-1. Bu repoyu bilgisayarınıza klonlayın:
-   ```bash
-  git clone https://github.com/aslanbaris13/ToDoListApp.git
+> 🗂️ **Archived personal project.** Built for learning purposes.
 
-2.ToDoListApp.xcodeproj dosyasını Xcode ile açın.
-3.iOS Simulator veya gerçek cihazda çalıştırın.
+---
 
-🛠️ Teknolojiler
-	•	Swift 5
-	•	SwiftUI
-	•	Xcode
+## Features
 
- 📜 Lisans
+- ✅ Add new tasks
+- ✏️ Edit existing tasks
+- 🗑️ Delete tasks
+- 📅 Add due dates to tasks
+- 🎨 Clean SwiftUI interface
 
-Bu proje MIT lisansı ile lisanslanmıştır. Dilediğiniz gibi kullanabilir ve değiştirebilirsiniz.
+---
+
+## Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Language | Swift 5 |
+| Framework | SwiftUI |
+| Platform | iOS |
+
+---
+
+## Setup
+
+```bash
+git clone https://github.com/aslanbaris13/ToDoListApp.git
+```
+Open `ToDoListApp.xcodeproj` in Xcode and run on simulator or device.
